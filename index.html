@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RedBloodMC | Store</title>
+
+  <!-- Minecraft font -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <!-- Tebex Popup -->
+  <script src="https://js.tebex.io/v/1.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<header>
+  <h1>RedBloodMC</h1>
+  <p class="ip">Redbloodmc.aternos.me:15526</p>
+
+  <button class="ip-btn" onclick="copyIP()">Copy IP</button>
+
+  <div id="status" class="status">Checking server status...</div>
+
+  <!-- Login -->
+  <div class="login-box">
+    <input type="text" id="username" placeholder="Minecraft Username">
+    <button onclick="login()">Login</button>
+    <p id="login-msg"></p>
+  </div>
+</header>
+
+<section class="container">
+  <h2>🔑 Crate Keys</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Epic Key</h3>
+      <img src="https://mc-icons.net/icon/54" alt="Key">
+      <span class="price">$2.99</span>
+      <button class="buy-btn" onclick="Tebex.checkout.open({package: 123456})">
+        Buy Key
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Legendary Key</h3>
+      <img src="https://mc-icons.net/icon/57" alt="Key">
+      <span class="price">$5.99</span>
+      <button class="buy-btn" onclick="Tebex.checkout.open({package: 123457})">
+        Buy Key
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <h2>👑 Ranks</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>VIP</h3>
+      <img src="https://mc-icons.net/icon/264" alt="Diamond">
+      <span class="price">$4.99</span>
+      <button class="buy-btn rank-btn" onclick="Tebex.checkout.open({package: 123458})">
+        Buy Rank
+      </button>
+    </div>
+
+    <div class="card glow">
+      <div class="badge">MOST POPULAR</div>
+      <h3>MVP</h3>
+      <img src="https://mc-icons.net/icon/276" alt="Sword">
+      <span class="price">$9.99</span>
+      <button class="buy-btn rank-btn" onclick="Tebex.checkout.open({package: 123459})">
+        Buy Rank
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Lifesteal+</h3>
+      <img src="https://mc-icons.net/icon/466" alt="Heart">
+      <span class="price">$19.99</span>
+      <button class="buy-btn rank-btn" onclick="Tebex.checkout.open({package: 123460})">
+        Buy Rank
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 RedBloodMC • Lifesteal & Survival</p>
+</footer>
+
+<script src="script.js"></script>
+
+<footer>
+  <p>© 2025 RedBloodMC • Lifesteal & Survival</p>
+</footer>
+
+<!-- MANUAL PAYMENT SECTION (MOVED INSIDE BODY) -->
+<section class="container">
+  <h2>💳 Manual Payment</h2>
+
+  <div class="card">
+    <input type="text" id="pay-username" placeholder="Minecraft Username">
+    <input type="text" id="pay-item" placeholder="Purchased Kit / Rank">
+    <input type="text" id="pay-txn" placeholder="Transaction ID">
+
+    <button type="button" class="buy-btn" onclick="sendPaymentEmail()">
+      Send Payment Details
+    </button>
+
+    <p class="note">Kits are given after payment verification.</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>
